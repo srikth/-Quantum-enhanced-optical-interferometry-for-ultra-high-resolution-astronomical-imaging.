@@ -3,7 +3,7 @@
 A Python simulation framework comparing **quantum entanglement-assisted optical interferometry** against **classical direct combination** and **classical heterodyne detection** for ultra-high-resolution (milliarcsecond-scale) astronomical imaging.
 
 ![Simulation Comparison](assets/simulation_results.png)
-*(Note: Replace `assets/simulation_results.png` with the path to your output figure in the repo)*
+
 
 ---
 
