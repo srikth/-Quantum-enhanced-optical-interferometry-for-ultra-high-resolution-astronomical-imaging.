@@ -71,7 +71,7 @@ python main.py
 
 ---
 
-## 📚 Theoretical References
+## 📚  References
 
 1. Gottesman, D., Jennewein, T., & Croke, S. (2012). *Longer-Baseline Telescopes Using Quantum Repeaters*. Physical Review Letters, 109(7), 070503.
 2. Khabiboulline, E. T., Borregaard, J., De Greve, K., & Lukin, M. D. (2019). *Optical Interferometry with Quantum Networks*. Physical Review Letters, 123(7), 070504.
@@ -79,6 +79,3 @@ python main.py
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
